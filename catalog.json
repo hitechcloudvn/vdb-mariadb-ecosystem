@@ -1,0 +1,240 @@
+{
+  "groups": [
+    {
+      "id": "agents",
+      "title_en": "AI agents and MCP",
+      "title_vi": "AI agent và MCP"
+    },
+    {
+      "id": "ai",
+      "title_en": "MariaDB Vector and Vietnamese AI",
+      "title_vi": "MariaDB Vector và AI tiếng Việt"
+    },
+    {
+      "id": "ops",
+      "title_en": "Provisioning, migration and operations",
+      "title_vi": "Khởi tạo, di trú và vận hành"
+    },
+    {
+      "id": "apps",
+      "title_en": "Application examples",
+      "title_vi": "Ứng dụng mẫu"
+    },
+    {
+      "id": "learn",
+      "title_en": "Workshop and learning",
+      "title_vi": "Workshop và học tập"
+    },
+    {
+      "id": "community",
+      "title_en": "Community tools (personal projects by a HiTechCloud engineer)",
+      "title_vi": "Công cụ cộng đồng (dự án cá nhân của kỹ sư HiTechCloud)"
+    }
+  ],
+  "repos": [
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-mcp",
+      "group": "agents",
+      "en": "HiTechCloud's own read-only MCP server for vDB MariaDB: connection and privilege checks, top queries, EXPLAIN, index and vector status.",
+      "vi": "Máy chủ MCP chỉ đọc của HiTechCloud cho vDB MariaDB: kiểm tra kết nối, quyền, truy vấn nặng, EXPLAIN, index và vector.",
+      "pending": true
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-agent-plugins",
+      "group": "agents",
+      "en": "vDB plugin for Claude Code, Codex, Cursor, VS Code and OpenCode: the vDB MCP server and skills, alongside the official MariaDB AI Plugins.",
+      "vi": "Plugin vDB cho Claude Code, Codex, Cursor, VS Code, OpenCode: máy chủ MCP và skill vDB, dùng kèm MariaDB AI Plugins chính thức.",
+      "pending": true
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-agent-kit",
+      "group": "agents",
+      "en": "Connect AI coding agents to vDB MariaDB through the official MariaDB AI Plugins: least-privilege MCP accounts, TLS setup, vDB skills.",
+      "vi": "Kết nối AI agent lập trình với vDB MariaDB qua MariaDB AI Plugins chính thức: tài khoản MCP quyền tối thiểu, TLS, skill vDB."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-slow-query-advisor",
+      "group": "agents",
+      "en": "Read-only advisor that finds slow queries and proposes indexes, with optional AI explanations.",
+      "vi": "Công cụ chỉ đọc tìm truy vấn chậm, đề xuất index, có thể giải thích bằng AI."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-vector-rag-vi",
+      "group": "ai",
+      "en": "Vietnamese RAG starter kit on MariaDB Vector with the HiTechCloud AI gateway.",
+      "vi": "Bộ khởi đầu RAG tiếng Việt trên MariaDB Vector với AI gateway HiTechCloud."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-terraform",
+      "group": "ops",
+      "en": "Terraform module that orders and manages vDB MariaDB through the HiTechCloud provider.",
+      "vi": "Module Terraform đặt và quản lý vDB MariaDB qua provider HiTechCloud.",
+      "pending": true
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-migrate",
+      "group": "ops",
+      "en": "MySQL and PostgreSQL to MariaDB migration checks, DDL translation and runbooks.",
+      "vi": "Kiểm tra tương thích, chuyển DDL và runbook di trú từ MySQL, PostgreSQL sang MariaDB."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-backup-pitr",
+      "group": "ops",
+      "en": "Logical backup and point-in-time recovery examples, tested end to end.",
+      "vi": "Ví dụ sao lưu logic và khôi phục theo thời điểm, kiểm thử đầu cuối."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-dev-compose",
+      "group": "ops",
+      "en": "Docker Compose and Helm for local dev parity with vDB versions, TLS and replicas.",
+      "vi": "Docker Compose và Helm cho môi trường dev giống vDB: phiên bản, TLS, replica."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-benchmark",
+      "group": "ops",
+      "en": "Reproducible sysbench methodology and result parser for managed MariaDB.",
+      "vi": "Phương pháp benchmark sysbench lặp lại được và bộ phân tích kết quả."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-observability",
+      "group": "ops",
+      "en": "Client-side monitoring: exporter config, tested Prometheus alerts, Grafana dashboard.",
+      "vi": "Giám sát phía ứng dụng: exporter, cảnh báo Prometheus có test, dashboard Grafana."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-ci-actions",
+      "group": "ops",
+      "en": "GitHub Actions to test applications against the vDB MariaDB version matrix.",
+      "vi": "GitHub Actions kiểm thử ứng dụng với các phiên bản vDB MariaDB."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-snippets",
+      "group": "apps",
+      "en": "TLS, pooling, failover retry and read/write split snippets in eight languages.",
+      "vi": "Đoạn mã TLS, pool, thử lại khi failover, tách đọc/ghi cho tám ngôn ngữ.",
+      "pending": true
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-laravel-example",
+      "group": "apps",
+      "en": "Laravel example app on vDB MariaDB.",
+      "vi": "Ứng dụng mẫu Laravel trên vDB MariaDB."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-nextjs-example",
+      "group": "apps",
+      "en": "Next.js example app on vDB MariaDB.",
+      "vi": "Ứng dụng mẫu Next.js trên vDB MariaDB."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-fastapi-example",
+      "group": "apps",
+      "en": "FastAPI example app on vDB MariaDB.",
+      "vi": "Ứng dụng mẫu FastAPI trên vDB MariaDB."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-go-example",
+      "group": "apps",
+      "en": "Go example service on vDB MariaDB.",
+      "vi": "Dịch vụ mẫu Go trên vDB MariaDB."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-rust-example",
+      "group": "apps",
+      "en": "Rust example service on vDB MariaDB.",
+      "vi": "Dịch vụ mẫu Rust trên vDB MariaDB."
+    },
+    {
+      "repo": "hitechcloudvn/vdb-mariadb-workshop",
+      "group": "learn",
+      "en": "Workshop curriculum for Vietnamese AI startups: AI agents (MCP) and MariaDB, slides and checked labs.",
+      "vi": "Giáo trình workshop cho startup AI Việt Nam: AI agent (MCP) và MariaDB, slide và lab có kiểm tra."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-slowlog-vi",
+      "group": "community",
+      "en": "Slow query log parser and aggregator (Rust).",
+      "vi": "Phân tích và tổng hợp slow query log (Rust)."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-index-advisor-vi",
+      "group": "community",
+      "en": "Offline index advisor from schema and queries (Rust).",
+      "vi": "Gợi ý index ngoại tuyến từ schema và truy vấn (Rust)."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-schema-diff-vi",
+      "group": "community",
+      "en": "Schema diff that emits ordered ALTER statements (Go).",
+      "vi": "So sánh schema, sinh câu ALTER theo thứ tự (Go)."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-migrate-lite-vi",
+      "group": "community",
+      "en": "Small versioned SQL migration tool (Go).",
+      "vi": "Công cụ migration SQL có phiên bản, gọn nhẹ (Go)."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-explain-vi",
+      "group": "community",
+      "en": "Explain EXPLAIN/ANALYZE FORMAT=JSON in Vietnamese (TypeScript).",
+      "vi": "Giải thích EXPLAIN/ANALYZE FORMAT=JSON bằng tiếng Việt (TypeScript)."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-sql-lint-vi",
+      "group": "community",
+      "en": "Linter for MariaDB migration files (Python).",
+      "vi": "Bộ lint cho file migration MariaDB (Python)."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-fulltext-vi",
+      "group": "community",
+      "en": "Vietnamese full-text search helpers: stopwords, diacritic folding, syllable shingles.",
+      "vi": "Tìm kiếm toàn văn tiếng Việt: stopword, bỏ dấu, ghép âm tiết."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-collation-vi",
+      "group": "community",
+      "en": "Vietnamese sorting and comparison matrix across MariaDB collations.",
+      "vi": "Ma trận sắp xếp, so sánh tiếng Việt qua các collation MariaDB."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-dump-anonymize-vi",
+      "group": "community",
+      "en": "Streaming anonymizer for dumps with Vietnamese personal data.",
+      "vi": "Ẩn danh dữ liệu cá nhân tiếng Việt trong file dump."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-vector-bench-vi",
+      "group": "community",
+      "en": "MariaDB Vector benchmark harness: recall, latency, index parameters.",
+      "vi": "Bộ đo MariaDB Vector: recall, độ trễ, tham số index."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-vector-notebooks-vi",
+      "group": "community",
+      "en": "Vietnamese Jupyter notebooks to learn MariaDB Vector.",
+      "vi": "Notebook tiếng Việt học MariaDB Vector.",
+      "pending": true
+    },
+    {
+      "repo": "thanhan92f1/mariadb-ai-skills-vi",
+      "group": "community",
+      "en": "Vietnamese-language agent skills for MariaDB, compatible with the official plugins.",
+      "vi": "Skill AI agent tiếng Việt cho MariaDB, dùng kèm plugin chính thức.",
+      "pending": true
+    },
+    {
+      "repo": "thanhan92f1/awesome-mariadb-vietnam",
+      "group": "community",
+      "en": "Curated MariaDB resources for Vietnamese developers.",
+      "vi": "Danh sách tài nguyên MariaDB cho lập trình viên Việt Nam."
+    },
+    {
+      "repo": "thanhan92f1/mariadb-notes-vi",
+      "group": "community",
+      "en": "Technical notes on MariaDB in Vietnamese, with runnable SQL.",
+      "vi": "Ghi chú kỹ thuật MariaDB bằng tiếng Việt, có SQL chạy được."
+    }
+  ]
+}
