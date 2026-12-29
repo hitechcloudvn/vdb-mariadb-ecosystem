@@ -36,15 +36,13 @@
       "repo": "hitechcloudvn/vdb-mariadb-mcp",
       "group": "agents",
       "en": "HiTechCloud's own read-only MCP server for vDB MariaDB: connection and privilege checks, top queries, EXPLAIN, index and vector status.",
-      "vi": "Máy chủ MCP chỉ đọc của HiTechCloud cho vDB MariaDB: kiểm tra kết nối, quyền, truy vấn nặng, EXPLAIN, index và vector.",
-      "pending": true
+      "vi": "Máy chủ MCP chỉ đọc của HiTechCloud cho vDB MariaDB: kiểm tra kết nối, quyền, truy vấn nặng, EXPLAIN, index và vector."
     },
     {
       "repo": "hitechcloudvn/vdb-mariadb-agent-plugins",
       "group": "agents",
       "en": "vDB plugin for Claude Code, Codex, Cursor, VS Code and OpenCode: the vDB MCP server and skills, alongside the official MariaDB AI Plugins.",
-      "vi": "Plugin vDB cho Claude Code, Codex, Cursor, VS Code, OpenCode: máy chủ MCP và skill vDB, dùng kèm MariaDB AI Plugins chính thức.",
-      "pending": true
+      "vi": "Plugin vDB cho Claude Code, Codex, Cursor, VS Code, OpenCode: máy chủ MCP và skill vDB, dùng kèm MariaDB AI Plugins chính thức."
     },
     {
       "repo": "hitechcloudvn/vdb-mariadb-agent-kit",
@@ -68,8 +66,7 @@
       "repo": "hitechcloudvn/vdb-mariadb-terraform",
       "group": "ops",
       "en": "Terraform module that orders and manages vDB MariaDB through the HiTechCloud provider.",
-      "vi": "Module Terraform đặt và quản lý vDB MariaDB qua provider HiTechCloud.",
-      "pending": true
+      "vi": "Module Terraform đặt và quản lý vDB MariaDB qua provider HiTechCloud."
     },
     {
       "repo": "hitechcloudvn/vdb-mariadb-migrate",
@@ -111,8 +108,7 @@
       "repo": "hitechcloudvn/vdb-mariadb-snippets",
       "group": "apps",
       "en": "TLS, pooling, failover retry and read/write split snippets in eight languages.",
-      "vi": "Đoạn mã TLS, pool, thử lại khi failover, tách đọc/ghi cho tám ngôn ngữ.",
-      "pending": true
+      "vi": "Đoạn mã TLS, pool, thử lại khi failover, tách đọc/ghi cho tám ngôn ngữ."
     },
     {
       "repo": "hitechcloudvn/vdb-mariadb-laravel-example",
@@ -214,15 +210,13 @@
       "repo": "thanhan92f1/mariadb-vector-notebooks-vi",
       "group": "community",
       "en": "Vietnamese Jupyter notebooks to learn MariaDB Vector.",
-      "vi": "Notebook tiếng Việt học MariaDB Vector.",
-      "pending": true
+      "vi": "Notebook tiếng Việt học MariaDB Vector."
     },
     {
       "repo": "thanhan92f1/mariadb-ai-skills-vi",
       "group": "community",
       "en": "Vietnamese-language agent skills for MariaDB, compatible with the official plugins.",
-      "vi": "Skill AI agent tiếng Việt cho MariaDB, dùng kèm plugin chính thức.",
-      "pending": true
+      "vi": "Skill AI agent tiếng Việt cho MariaDB, dùng kèm plugin chính thức."
     },
     {
       "repo": "thanhan92f1/awesome-mariadb-vietnam",

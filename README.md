@@ -53,8 +53,8 @@ container for development.
 
 | Repository | What it is | CI |
 |---|---|---|
-| `hitechcloudvn/vdb-mariadb-mcp` | HiTechCloud's own read-only MCP server for vDB MariaDB: connection and privilege checks, top queries, EXPLAIN, index and vector status. | being published |
-| `hitechcloudvn/vdb-mariadb-agent-plugins` | vDB plugin for Claude Code, Codex, Cursor, VS Code and OpenCode: the vDB MCP server and skills, alongside the official MariaDB AI Plugins. | being published |
+| [hitechcloudvn/vdb-mariadb-mcp](https://github.com/hitechcloudvn/vdb-mariadb-mcp) | HiTechCloud's own read-only MCP server for vDB MariaDB: connection and privilege checks, top queries, EXPLAIN, index and vector status. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-mcp/actions/workflows/ci.yml) |
+| [hitechcloudvn/vdb-mariadb-agent-plugins](https://github.com/hitechcloudvn/vdb-mariadb-agent-plugins) | vDB plugin for Claude Code, Codex, Cursor, VS Code and OpenCode: the vDB MCP server and skills, alongside the official MariaDB AI Plugins. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-agent-plugins/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-agent-plugins/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-agent-kit](https://github.com/hitechcloudvn/vdb-mariadb-agent-kit) | Connect AI coding agents to vDB MariaDB through the official MariaDB AI Plugins: least-privilege MCP accounts, TLS setup, vDB skills. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-agent-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-agent-kit/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-slow-query-advisor](https://github.com/hitechcloudvn/vdb-mariadb-slow-query-advisor) | Read-only advisor that finds slow queries and proposes indexes, with optional AI explanations. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-slow-query-advisor/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-slow-query-advisor/actions/workflows/ci.yml) |
 
@@ -68,7 +68,7 @@ container for development.
 
 | Repository | What it is | CI |
 |---|---|---|
-| `hitechcloudvn/vdb-mariadb-terraform` | Terraform module that orders and manages vDB MariaDB through the HiTechCloud provider. | being published |
+| [hitechcloudvn/vdb-mariadb-terraform](https://github.com/hitechcloudvn/vdb-mariadb-terraform) | Terraform module that orders and manages vDB MariaDB through the HiTechCloud provider. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-terraform/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-terraform/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-migrate](https://github.com/hitechcloudvn/vdb-mariadb-migrate) | MySQL and PostgreSQL to MariaDB migration checks, DDL translation and runbooks. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-migrate/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-migrate/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-backup-pitr](https://github.com/hitechcloudvn/vdb-mariadb-backup-pitr) | Logical backup and point-in-time recovery examples, tested end to end. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-backup-pitr/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-backup-pitr/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-dev-compose](https://github.com/hitechcloudvn/vdb-mariadb-dev-compose) | Docker Compose and Helm for local dev parity with vDB versions, TLS and replicas. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-dev-compose/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-dev-compose/actions/workflows/ci.yml) |
@@ -80,7 +80,7 @@ container for development.
 
 | Repository | What it is | CI |
 |---|---|---|
-| `hitechcloudvn/vdb-mariadb-snippets` | TLS, pooling, failover retry and read/write split snippets in eight languages. | being published |
+| [hitechcloudvn/vdb-mariadb-snippets](https://github.com/hitechcloudvn/vdb-mariadb-snippets) | TLS, pooling, failover retry and read/write split snippets in eight languages. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-snippets/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-snippets/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-laravel-example](https://github.com/hitechcloudvn/vdb-mariadb-laravel-example) | Laravel example app on vDB MariaDB. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-laravel-example/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-laravel-example/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-nextjs-example](https://github.com/hitechcloudvn/vdb-mariadb-nextjs-example) | Next.js example app on vDB MariaDB. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-nextjs-example/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-nextjs-example/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-fastapi-example](https://github.com/hitechcloudvn/vdb-mariadb-fastapi-example) | FastAPI example app on vDB MariaDB. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-fastapi-example/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-fastapi-example/actions/workflows/ci.yml) |
@@ -107,12 +107,12 @@ container for development.
 | [thanhan92f1/mariadb-collation-vi](https://github.com/thanhan92f1/mariadb-collation-vi) | Vietnamese sorting and comparison matrix across MariaDB collations. | [![CI](https://github.com/thanhan92f1/mariadb-collation-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-collation-vi/actions/workflows/ci.yml) |
 | [thanhan92f1/mariadb-dump-anonymize-vi](https://github.com/thanhan92f1/mariadb-dump-anonymize-vi) | Streaming anonymizer for dumps with Vietnamese personal data. | [![CI](https://github.com/thanhan92f1/mariadb-dump-anonymize-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-dump-anonymize-vi/actions/workflows/ci.yml) |
 | [thanhan92f1/mariadb-vector-bench-vi](https://github.com/thanhan92f1/mariadb-vector-bench-vi) | MariaDB Vector benchmark harness: recall, latency, index parameters. | [![CI](https://github.com/thanhan92f1/mariadb-vector-bench-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-vector-bench-vi/actions/workflows/ci.yml) |
-| `thanhan92f1/mariadb-vector-notebooks-vi` | Vietnamese Jupyter notebooks to learn MariaDB Vector. | being published |
-| `thanhan92f1/mariadb-ai-skills-vi` | Vietnamese-language agent skills for MariaDB, compatible with the official plugins. | being published |
+| [thanhan92f1/mariadb-vector-notebooks-vi](https://github.com/thanhan92f1/mariadb-vector-notebooks-vi) | Vietnamese Jupyter notebooks to learn MariaDB Vector. | [![CI](https://github.com/thanhan92f1/mariadb-vector-notebooks-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-vector-notebooks-vi/actions/workflows/ci.yml) |
+| [thanhan92f1/mariadb-ai-skills-vi](https://github.com/thanhan92f1/mariadb-ai-skills-vi) | Vietnamese-language agent skills for MariaDB, compatible with the official plugins. | [![CI](https://github.com/thanhan92f1/mariadb-ai-skills-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-ai-skills-vi/actions/workflows/ci.yml) |
 | [thanhan92f1/awesome-mariadb-vietnam](https://github.com/thanhan92f1/awesome-mariadb-vietnam) | Curated MariaDB resources for Vietnamese developers. | [![CI](https://github.com/thanhan92f1/awesome-mariadb-vietnam/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/awesome-mariadb-vietnam/actions/workflows/ci.yml) |
 | [thanhan92f1/mariadb-notes-vi](https://github.com/thanhan92f1/mariadb-notes-vi) | Technical notes on MariaDB in Vietnamese, with runnable SQL. | [![CI](https://github.com/thanhan92f1/mariadb-notes-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-notes-vi/actions/workflows/ci.yml) |
 
-33 repositories: 19 in hitechcloudvn, 14 personal (6 being published).
+33 repositories: 19 in hitechcloudvn, 14 personal (0 being published).
 
 <!-- catalog:end -->
 

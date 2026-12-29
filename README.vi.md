@@ -51,8 +51,8 @@ cục bộ để phát triển.
 
 | Kho mã | Nội dung | CI |
 |---|---|---|
-| `hitechcloudvn/vdb-mariadb-mcp` | Máy chủ MCP chỉ đọc của HiTechCloud cho vDB MariaDB: kiểm tra kết nối, quyền, truy vấn nặng, EXPLAIN, index và vector. | đang phát hành |
-| `hitechcloudvn/vdb-mariadb-agent-plugins` | Plugin vDB cho Claude Code, Codex, Cursor, VS Code, OpenCode: máy chủ MCP và skill vDB, dùng kèm MariaDB AI Plugins chính thức. | đang phát hành |
+| [hitechcloudvn/vdb-mariadb-mcp](https://github.com/hitechcloudvn/vdb-mariadb-mcp) | Máy chủ MCP chỉ đọc của HiTechCloud cho vDB MariaDB: kiểm tra kết nối, quyền, truy vấn nặng, EXPLAIN, index và vector. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-mcp/actions/workflows/ci.yml) |
+| [hitechcloudvn/vdb-mariadb-agent-plugins](https://github.com/hitechcloudvn/vdb-mariadb-agent-plugins) | Plugin vDB cho Claude Code, Codex, Cursor, VS Code, OpenCode: máy chủ MCP và skill vDB, dùng kèm MariaDB AI Plugins chính thức. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-agent-plugins/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-agent-plugins/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-agent-kit](https://github.com/hitechcloudvn/vdb-mariadb-agent-kit) | Kết nối AI agent lập trình với vDB MariaDB qua MariaDB AI Plugins chính thức: tài khoản MCP quyền tối thiểu, TLS, skill vDB. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-agent-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-agent-kit/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-slow-query-advisor](https://github.com/hitechcloudvn/vdb-mariadb-slow-query-advisor) | Công cụ chỉ đọc tìm truy vấn chậm, đề xuất index, có thể giải thích bằng AI. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-slow-query-advisor/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-slow-query-advisor/actions/workflows/ci.yml) |
 
@@ -66,7 +66,7 @@ cục bộ để phát triển.
 
 | Kho mã | Nội dung | CI |
 |---|---|---|
-| `hitechcloudvn/vdb-mariadb-terraform` | Module Terraform đặt và quản lý vDB MariaDB qua provider HiTechCloud. | đang phát hành |
+| [hitechcloudvn/vdb-mariadb-terraform](https://github.com/hitechcloudvn/vdb-mariadb-terraform) | Module Terraform đặt và quản lý vDB MariaDB qua provider HiTechCloud. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-terraform/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-terraform/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-migrate](https://github.com/hitechcloudvn/vdb-mariadb-migrate) | Kiểm tra tương thích, chuyển DDL và runbook di trú từ MySQL, PostgreSQL sang MariaDB. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-migrate/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-migrate/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-backup-pitr](https://github.com/hitechcloudvn/vdb-mariadb-backup-pitr) | Ví dụ sao lưu logic và khôi phục theo thời điểm, kiểm thử đầu cuối. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-backup-pitr/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-backup-pitr/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-dev-compose](https://github.com/hitechcloudvn/vdb-mariadb-dev-compose) | Docker Compose và Helm cho môi trường dev giống vDB: phiên bản, TLS, replica. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-dev-compose/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-dev-compose/actions/workflows/ci.yml) |
@@ -78,7 +78,7 @@ cục bộ để phát triển.
 
 | Kho mã | Nội dung | CI |
 |---|---|---|
-| `hitechcloudvn/vdb-mariadb-snippets` | Đoạn mã TLS, pool, thử lại khi failover, tách đọc/ghi cho tám ngôn ngữ. | đang phát hành |
+| [hitechcloudvn/vdb-mariadb-snippets](https://github.com/hitechcloudvn/vdb-mariadb-snippets) | Đoạn mã TLS, pool, thử lại khi failover, tách đọc/ghi cho tám ngôn ngữ. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-snippets/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-snippets/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-laravel-example](https://github.com/hitechcloudvn/vdb-mariadb-laravel-example) | Ứng dụng mẫu Laravel trên vDB MariaDB. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-laravel-example/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-laravel-example/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-nextjs-example](https://github.com/hitechcloudvn/vdb-mariadb-nextjs-example) | Ứng dụng mẫu Next.js trên vDB MariaDB. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-nextjs-example/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-nextjs-example/actions/workflows/ci.yml) |
 | [hitechcloudvn/vdb-mariadb-fastapi-example](https://github.com/hitechcloudvn/vdb-mariadb-fastapi-example) | Ứng dụng mẫu FastAPI trên vDB MariaDB. | [![CI](https://github.com/hitechcloudvn/vdb-mariadb-fastapi-example/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-fastapi-example/actions/workflows/ci.yml) |
@@ -105,12 +105,12 @@ cục bộ để phát triển.
 | [thanhan92f1/mariadb-collation-vi](https://github.com/thanhan92f1/mariadb-collation-vi) | Ma trận sắp xếp, so sánh tiếng Việt qua các collation MariaDB. | [![CI](https://github.com/thanhan92f1/mariadb-collation-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-collation-vi/actions/workflows/ci.yml) |
 | [thanhan92f1/mariadb-dump-anonymize-vi](https://github.com/thanhan92f1/mariadb-dump-anonymize-vi) | Ẩn danh dữ liệu cá nhân tiếng Việt trong file dump. | [![CI](https://github.com/thanhan92f1/mariadb-dump-anonymize-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-dump-anonymize-vi/actions/workflows/ci.yml) |
 | [thanhan92f1/mariadb-vector-bench-vi](https://github.com/thanhan92f1/mariadb-vector-bench-vi) | Bộ đo MariaDB Vector: recall, độ trễ, tham số index. | [![CI](https://github.com/thanhan92f1/mariadb-vector-bench-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-vector-bench-vi/actions/workflows/ci.yml) |
-| `thanhan92f1/mariadb-vector-notebooks-vi` | Notebook tiếng Việt học MariaDB Vector. | đang phát hành |
-| `thanhan92f1/mariadb-ai-skills-vi` | Skill AI agent tiếng Việt cho MariaDB, dùng kèm plugin chính thức. | đang phát hành |
+| [thanhan92f1/mariadb-vector-notebooks-vi](https://github.com/thanhan92f1/mariadb-vector-notebooks-vi) | Notebook tiếng Việt học MariaDB Vector. | [![CI](https://github.com/thanhan92f1/mariadb-vector-notebooks-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-vector-notebooks-vi/actions/workflows/ci.yml) |
+| [thanhan92f1/mariadb-ai-skills-vi](https://github.com/thanhan92f1/mariadb-ai-skills-vi) | Skill AI agent tiếng Việt cho MariaDB, dùng kèm plugin chính thức. | [![CI](https://github.com/thanhan92f1/mariadb-ai-skills-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-ai-skills-vi/actions/workflows/ci.yml) |
 | [thanhan92f1/awesome-mariadb-vietnam](https://github.com/thanhan92f1/awesome-mariadb-vietnam) | Danh sách tài nguyên MariaDB cho lập trình viên Việt Nam. | [![CI](https://github.com/thanhan92f1/awesome-mariadb-vietnam/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/awesome-mariadb-vietnam/actions/workflows/ci.yml) |
 | [thanhan92f1/mariadb-notes-vi](https://github.com/thanhan92f1/mariadb-notes-vi) | Ghi chú kỹ thuật MariaDB bằng tiếng Việt, có SQL chạy được. | [![CI](https://github.com/thanhan92f1/mariadb-notes-vi/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhan92f1/mariadb-notes-vi/actions/workflows/ci.yml) |
 
-33 kho mã: 19 thuộc hitechcloudvn, 14 cá nhân (6 đang phát hành).
+33 kho mã: 19 thuộc hitechcloudvn, 14 cá nhân (0 đang phát hành).
 
 <!-- catalog:end -->
 
