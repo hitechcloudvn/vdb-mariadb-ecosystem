@@ -1,15 +1,20 @@
-> [English](README.md) | **Tiếng Việt**
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="Hệ sinh thái vDB MariaDB: Mục lục công cụ, ứng dụng mẫu và bài học mã nguồn mở quanh HiTechCloud vDB MariaDB"></p>
 
 # Hệ sinh thái vDB MariaDB
 
-[![CI](https://github.com/hitechcloudvn/vdb-mariadb-ecosystem/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-ecosystem/actions/workflows/ci.yml)
+[English](README.md) · **Tiếng Việt**
 
-Mục lục các dự án mã nguồn mở xoay quanh **vDB MariaDB**, dịch vụ MariaDB được quản lý của HiTechCloud,
-và các công cụ cộng đồng cho MariaDB do kỹ sư HiTechCloud viết: AI agent và MCP, MariaDB Vector cho
-ứng dụng AI tiếng Việt, di trú dữ liệu, vận hành, ứng dụng mẫu và giáo trình workshop.
+Bắt đầu ở đây để tìm đúng kho mã bạn cần. Mục lục này liệt kê các dự án mã nguồn mở quanh **vDB MariaDB**, dịch vụ MariaDB được quản lý của HiTechCloud, cùng các công cụ cộng đồng do một kỹ sư HiTechCloud viết: agent và MCP, MariaDB Vector cho AI tiếng Việt, di chuyển dữ liệu, vận hành, ứng dụng mẫu và workshop.
 
-> Dự án độc lập của HiTechCloud. Không phải sản phẩm chính thức của, và không được MariaDB Foundation
-> hay MariaDB plc bảo trợ. MariaDB là nhãn hiệu của MariaDB plc / MariaDB Foundation.
+> Dự án độc lập của HiTechCloud. Không phải sản phẩm chính thức của, và không được MariaDB Foundation hay MariaDB plc bảo trợ. MariaDB là nhãn hiệu của MariaDB plc / MariaDB Foundation.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/vdb-mariadb-ecosystem-vi.pptx), [PDF](docs/presentation/vdb-mariadb-ecosystem-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Mục lục gồm những mảng nào: Agent và MCP; MariaDB Vector; Vận hành; Ứng dụng mẫu; Workshop; Công cụ cộng đồng"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="catalog.json → catalog.py → CI kiểm tra → Kiểm tra từ xa"></p>
 
 ## Tóm tắt vDB MariaDB
 
@@ -124,6 +129,14 @@ cục bộ để phát triển.
 Mỗi kho đều nhận issue và pull request. Muốn thêm kho vào mục lục này, sửa `catalog.json` rồi chạy
 `python scripts/catalog.py`.
 
+## CI
+
+[![CI](https://github.com/hitechcloudvn/vdb-mariadb-ecosystem/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-ecosystem/actions/workflows/ci.yml)
+
 ## Giấy phép
 
 [Apache-2.0](LICENSE).
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)

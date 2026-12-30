@@ -1,15 +1,20 @@
-> **English** | [Tiếng Việt](README.vi.md)
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="vDB MariaDB ecosystem: Index of the open source tools, examples and lessons around HiTechCloud vDB MariaDB"></p>
 
 # vDB MariaDB ecosystem
 
-[![CI](https://github.com/hitechcloudvn/vdb-mariadb-ecosystem/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-ecosystem/actions/workflows/ci.yml)
+**English** · [Tiếng Việt](README.vi.md)
 
-Index of the open-source work around **vDB MariaDB**, HiTechCloud's managed MariaDB service, and of
-community tools for MariaDB written by HiTechCloud engineers: AI agents and MCP, MariaDB Vector for
-Vietnamese AI applications, migration, operations, example applications and a workshop curriculum.
+Start here to find the right repository. This index lists the open source projects around **vDB MariaDB**, HiTechCloud's managed MariaDB service, and the community MariaDB tools written by a HiTechCloud engineer: agents and MCP, MariaDB Vector for Vietnamese AI, migration, operations, example applications and a workshop.
 
-> Independent project by HiTechCloud. Not an official product of, and not endorsed by, the MariaDB
-> Foundation or MariaDB plc. MariaDB is a trademark of MariaDB plc / MariaDB Foundation.
+> Independent project by HiTechCloud. Not an official product of, and not endorsed by, the MariaDB Foundation or MariaDB plc. MariaDB is a trademark of MariaDB plc / MariaDB Foundation.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/vdb-mariadb-ecosystem-en.pptx), [PDF](docs/presentation/vdb-mariadb-ecosystem-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the index covers: Agents and MCP; MariaDB Vector; Operations; Application examples; Workshop; Community tools"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="catalog.json → catalog.py → CI check → Remote check"></p>
 
 ## vDB MariaDB in brief
 
@@ -127,6 +132,14 @@ container for development.
 Issues and pull requests are welcome in each repository. To add a repository to this index, edit
 `catalog.json` and run `python scripts/catalog.py`.
 
+## CI
+
+[![CI](https://github.com/hitechcloudvn/vdb-mariadb-ecosystem/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/vdb-mariadb-ecosystem/actions/workflows/ci.yml)
+
 ## Licence
 
 [Apache-2.0](LICENSE).
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
